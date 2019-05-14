@@ -1,4 +1,4 @@
-﻿= Using android-vnc-viewer =
+﻿# Using android-vnc-viewer
 
 **android-vnc-viewer** lets you use your Android mobile device as a client for a VNC server.  It is a work in progress and still has a number of limitations.
 
@@ -12,13 +12,13 @@ Next to the list is a *Connect* button.  The *Connect* button will start the VNC
 
 The bottom section of the page is where you enter your connection configurations.  There are more options than will fit on the page, so this section scrolls.
 
-[_*Nickname*_ Each configuration you create can have a nickname which will make it easy to find in the list.  Enter that name here.
+  **Nickname** Each configuration you create can have a nickname which will make it easy to find in the list.  Enter that name here.
 
-  _*Password*_ If your VNC server is configured to require a password, enter that password here.  Most configuration settings are stored in a simple database on your device.  The password will only be stored if you check _Keep_; otherwise, you will have to re-enter it when you recall a configuration.  Even if the password is not stored in the database, it will remain available on the page for as long as *android-vnc-viewer* runs on your device.
+  **Password** If your VNC server is configured to require a password, enter that password here.  Most configuration settings are stored in a simple database on your device.  The password will only be stored if you check _Keep_; otherwise, you will have to re-enter it when you recall a configuration.  Even if the password is not stored in the database, it will remain available on the page for as long as *android-vnc-viewer* runs on your device.
 
-  _*Address*_ This is where you enter the DNS name or IP address of the computer running the VNC server to which you want to connect.
+  **Address** This is where you enter the DNS name or IP address of the computer running the VNC server to which you want to connect.
 
-[http://sites.google.com/site/androidvncviewer/home/config2.png](http://sites.google.com/site/androidvncviewer/home/config.png])
+![http://sites.google.com/site/androidvncviewer/home/config2.png](http://sites.google.com/site/androidvncviewer/home/config.png])
   **Port** Here you should enter the port number of the VNC server.  This field will default to the first VNC port number, 5900.
 
   **Color Format** The client supports a number of color formats, which are specified by number of colors/number of bits per pixel.  Formats with more bits per pixel provide greater fidelity to high color depth displays, but use more bandwidth (sometimes dramatically more because they don't compress as well) and more CPU on your Android device.  Not all VNC servers support all color depths; OS/X Remote Desktop for example requires 24-bit color.  If you are having trouble connecting, try another color depth.
@@ -34,7 +34,7 @@ The bottom section of the page is where you enter your connection configurations
 The menu on this page allows you to *Delete* unneeded connection configurations;
 to *Save as Copy* an existing connection to base a different configuration from it; or to open this *Manual/Wiki*.
 
-[## VNC Client
+## VNC Client
 
 After you press the connect button, *android-vnc-viewer* will try to connect to the specified VNC server.  If it is able to handshake, authenticate and download the first frame, you will be able to see and control the served display.
 
@@ -42,7 +42,7 @@ In general, VNC servers expect clients with a full keyboard, a mouse and a
 generously-sized screen.  Because the Android device lacks these,
 *android-vnc-client* has some special adaptations to make it usable.
 
-[http://sites.google.com/site/androidvncviewer/home/connectmenu.png](http://sites.google.com/site/androidvncviewer/home/config%20menu.png])
+![http://sites.google.com/site/androidvncviewer/home/connectmenu.png](http://sites.google.com/site/androidvncviewer/home/config%20menu.png])
 ### Scaling
 
 The served display can be shown on the Android device in three modes.  You
@@ -104,7 +104,7 @@ device (i.e., a G1) as a VNC controller.
 
   *Color Mode* (Menu-C) Allows you to switch the [Color Mode](#Connection_Configuration) of your connection.
 
-[_Pan Follows Mouse_ (Menu-F) The display will automatically pan to follow the mouse around the screen
+  _Pan Follows Mouse_ (Menu-F) The display will automatically pan to follow the mouse around the screen
   
   _Mouse follow pan_ If you pan the display so the mouse moves off the visible portion of the screen, the mouse will be warped to the middle of the screen.  You can use both follow modes together.
   
@@ -118,7 +118,7 @@ device (i.e., a G1) as a VNC controller.
 
 ## Special Keys
 
-[The _Send Keys_ (Menu-S) button opens the *Send Special Keys* dialog.  This allows you to access all the keys on a full-sized keyboard, or to send keys or any mouse button with any combination of the modifiers Shift, Alt and Ctrl.  (You might even use it as a touch-screen keyboard, but you would have to
+The _Send Keys_ (Menu-S) button opens the *Send Special Keys* dialog.  This allows you to access all the keys on a full-sized keyboard, or to send keys or any mouse button with any combination of the modifiers Shift, Alt and Ctrl.  (You might even use it as a touch-screen keyboard, but you would have to
 be incredibly patient.)
 
 The dialog has checkboxes to select Shift, Alt and Ctrl, and a list of keys to select from.  When you have the desired
