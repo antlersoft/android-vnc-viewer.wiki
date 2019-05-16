@@ -19,6 +19,7 @@ The bottom section of the page is where you enter your connection configurations
   **Address** This is where you enter the DNS name or IP address of the computer running the VNC server to which you want to connect.
 
 ![Configuration screen](images/config.png)
+
   **Port** Here you should enter the port number of the VNC server.  This field will default to the first VNC port number, 5900.
 
   **Color Format** The client supports a number of color formats, which are specified by number of colors/number of bits per pixel.  Formats with more bits per pixel provide greater fidelity to high color depth displays, but use more bandwidth (sometimes dramatically more because they don't compress as well) and more CPU on your Android device.  Not all VNC servers support all color depths; OS/X Remote Desktop for example requires 24-bit color.  If you are having trouble connecting, try another color depth.
@@ -42,7 +43,8 @@ In general, VNC servers expect clients with a full keyboard, a mouse and a
 generously-sized screen.  Because the Android device lacks these,
 *android-vnc-client* has some special adaptations to make it usable.
 
-![Connect Menu](images/connectmenu2.png])
+![Connect Menu](images/connectmenu2.png)
+
 ### Scaling
 
 The served display can be shown on the Android device in three modes.  You
@@ -115,7 +117,8 @@ device (i.e., a G1) as a VNC controller.
   _Info_ (Menu-I) Gives information about current configuration
 
   _Send Key Again_ (Menu-G) Send the last sent again
-![Special Keys](images/specialkeys.png])
+
+![Special Keys](images/specialkeys.png)
 
 ## Special Keys
 
