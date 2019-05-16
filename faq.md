@@ -33,10 +33,13 @@
 
   You'll probably also need to check "Force full-screen bitmap".  Unfortunately, this may result in android-vnc-viewer running out of memory and crashing on hi-res Mac screens (the Droid and Nexus can handle higher-res screens than older phones).  See also [Why am I seeing green?](#3.)
 
-## 3. Why am I seeing green?
+## 3. Crash on opeing, or green screen.
 
   Working with large PC screens can require more RAM than Android
-  allows any one app to have.  To work around this, android-vnc-viewer breaks
+  allows any one app to have.  If the app crashes when you try to connect,
+  this can be a problem: try setting "Force full screen bitmap" to Off
+  in the connection settings.  This turns on tiled mode,
+  where android-vnc-viewer breaks
   large PC screens into smaller chunks that will fit into its memory.
   In normal operation you will see a patch of green that indicates
   that an update from the server has overlapped a tile and needs
